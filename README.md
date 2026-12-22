@@ -28,6 +28,6 @@
 
 ---
 
-## 🚀 Coming Soon
+## 🚀 📂 Featured Projects
 
-- Projects will be added here soon. Stay tuned!
+- [🧮 Python Calculator](https://github.com/ahmed2mhmed/python-calculator) - A desktop calculator with a GUI built using Python and tkinter, featuring a custom-built math parser

@@ -31,9 +31,3 @@
 ## 🚀 Coming Soon
 
 - Projects will be added here soon. Stay tuned!
-
----
-
-## 🚀 Coming Soon
-
-- Projects will be added here soon. Stay tuned!
